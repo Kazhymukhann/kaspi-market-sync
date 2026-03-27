@@ -1,0 +1,15 @@
+{
+  "name": "kaspi-market-sync",
+  "version": "1.0.0",
+  "description": "Kaspi Market orders → Google Sheets sync",
+  "main": "src/sync.js",
+  "scripts": {
+    "start": "node src/sync.js",
+    "sync": "node src/sync.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "dotenv": "^16.4.5",
+    "googleapis": "^146.0.0"
+  }
+}
